@@ -33,7 +33,7 @@ latest_posts:
   @media (min-width: 576px) {
     /* Lift the photo so its top edge sits on the subtitle line ... */
     .profile {
-      width: 22%;
+      width: 25%;
       margin-top: -34px;
     }
 
@@ -48,7 +48,7 @@ latest_posts:
     /* ... and keep the header text out of the photo column so the two
        never collide on that shared line. */
     .post-header .desc {
-      padding-right: calc(22% + 1rem);
+      padding-right: calc(25% + 1rem);
     }
   }
 </style>
