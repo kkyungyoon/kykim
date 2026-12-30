@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Ongoing joint research with **Microsoft Research Asia** on VLA + teleoperation. 🤖
+Ongoing joint research with **Microsoft Research Asia** on VLA. 🤖
